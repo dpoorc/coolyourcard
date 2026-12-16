@@ -1,0 +1,15 @@
+[Unit]
+Description=CoolYourCard GPU fan control daemon
+Documentation=https://github.com/dpoorc/coolyourcard
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/coolyourcard
+Restart=on-failure
+RestartSec=2
+# Do not restart on a configuration error (exit code 78, EX_CONFIG).
+RestartPreventExitStatus=78
+
+[Install]
+WantedBy=multi-user.target

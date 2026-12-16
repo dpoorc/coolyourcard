@@ -1,0 +1,13 @@
+temp_min = 30
+temp_low = 40
+temp_high = 47
+temp_max = 57
+speed_min = 30
+speed_low = 45
+speed_high = 65
+speed_max = 80
+interval = 1
+threshold = 5
+silent = false
+verbose = false
+function = "step"
